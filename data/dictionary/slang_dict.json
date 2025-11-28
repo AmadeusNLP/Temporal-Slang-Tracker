@@ -1,0 +1,120 @@
+[
+  {
+    "term": "bocil kematian",
+    "meaning": "anak kecil yang bertingkah dewasa/mature beyond their years",
+    "first_seen": "2024-03-15",
+    "peak_date": "2024-05-20",
+    "predicted_obsolete": "2024-12-01",
+    "platforms": ["tiktok", "twitter"],
+    "origin_region": "jakarta_selatan",
+    "spread_pattern": {
+      "jakarta_selatan": "2024-03-15",
+      "jakarta_pusat": "2024-03-18",
+      "depok": "2024-03-22",
+      "tangerang": "2024-03-25",
+      "bekasi": "2024-04-01"
+    },
+    "regional_popularity": {
+      "jakarta_selatan": 0.95,
+      "jakarta_pusat": 0.82,
+      "depok": 0.78,
+      "tangerang": 0.65,
+      "bekasi": 0.58
+    },
+    "lifecycle_stage": "decline",
+    "frequency": 1250,
+    "engagement": 45000
+  },
+  {
+    "term": "gass poll",
+    "meaning": "ayo langsung/let's go immediately",
+    "first_seen": "2024-06-10",
+    "peak_date": "2024-08-15",
+    "predicted_obsolete": "2025-02-01",
+    "platforms": ["tiktok", "instagram", "twitter"],
+    "origin_region": "jakarta_pusat",
+    "spread_pattern": {
+      "jakarta_pusat": "2024-06-10",
+      "jakarta_selatan": "2024-06-12",
+      "tangerang": "2024-06-15",
+      "bekasi": "2024-06-18",
+      "depok": "2024-06-20"
+    },
+    "regional_popularity": {
+      "jakarta_pusat": 0.88,
+      "jakarta_selatan": 0.92,
+      "tangerang": 0.75,
+      "bekasi": 0.70,
+      "depok": 0.82
+    },
+    "lifecycle_stage": "peak",
+    "frequency": 2100,
+    "engagement": 78000
+  },
+  {
+    "term": "kiyowo",
+    "meaning": "imut/lucu/cute",
+    "first_seen": "2024-09-01",
+    "peak_date": "2024-11-15",
+    "predicted_obsolete": "2025-04-01",
+    "platforms": ["tiktok"],
+    "origin_region": "jakarta_selatan",
+    "spread_pattern": {
+      "jakarta_selatan": "2024-09-01",
+      "jakarta_pusat": "2024-09-05",
+      "depok": "2024-09-10"
+    },
+    "regional_popularity": {
+      "jakarta_selatan": 0.93,
+      "jakarta_pusat": 0.76,
+      "depok": 0.68
+    },
+    "lifecycle_stage": "peak",
+    "frequency": 1800,
+    "engagement": 62000
+  },
+  {
+    "term": "kepo maksimal",
+    "meaning": "sangat ingin tahu/overly curious",
+    "first_seen": "2024-10-15",
+    "peak_date": "2024-12-20",
+    "predicted_obsolete": "2025-05-01",
+    "platforms": ["twitter", "instagram"],
+    "origin_region": "depok",
+    "spread_pattern": {
+      "depok": "2024-10-15",
+      "jakarta_selatan": "2024-10-18",
+      "jakarta_pusat": "2024-10-22"
+    },
+    "regional_popularity": {
+      "depok": 0.89,
+      "jakarta_selatan": 0.81,
+      "jakarta_pusat": 0.74
+    },
+    "lifecycle_stage": "growth",
+    "frequency": 950,
+    "engagement": 34000
+  },
+  {
+    "term": "santuy aja",
+    "meaning": "santai saja/just relax",
+    "first_seen": "2024-01-10",
+    "peak_date": "2024-04-15",
+    "predicted_obsolete": "2024-10-01",
+    "platforms": ["instagram", "twitter"],
+    "origin_region": "jakarta_barat",
+    "spread_pattern": {
+      "jakarta_barat": "2024-01-10",
+      "jakarta_pusat": "2024-01-12",
+      "tangerang": "2024-01-15"
+    },
+    "regional_popularity": {
+      "jakarta_barat": 0.87,
+      "jakarta_pusat": 0.79,
+      "tangerang": 0.72
+    },
+    "lifecycle_stage": "decline",
+    "frequency": 650,
+    "engagement": 21000
+  }
+]

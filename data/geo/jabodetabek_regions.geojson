@@ -1,0 +1,113 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Jakarta Pusat",
+        "code": "jakarta_pusat",
+        "description": "Central Jakarta - Business & cultural hub"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.8227, -6.1745]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Jakarta Selatan",
+        "code": "jakarta_selatan",
+        "description": "South Jakarta - Affluent, Gen Z trendsetter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.8106, -6.2615]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Jakarta Barat",
+        "code": "jakarta_barat",
+        "description": "West Jakarta - Diverse working class"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.7637, -6.1674]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Jakarta Utara",
+        "code": "jakarta_utara",
+        "description": "North Jakarta - Coastal, mixed demographics"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.8895, -6.1225]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Jakarta Timur",
+        "code": "jakarta_timur",
+        "description": "East Jakarta - Middle class, traditional"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.8988, -6.2635]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bogor",
+        "code": "bogor",
+        "description": "Satellite city - Students, suburban"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.8167, -6.5950]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Depok",
+        "code": "depok",
+        "description": "Satellite city - University town (UI)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.7942, -6.4025]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tangerang",
+        "code": "tangerang",
+        "description": "Satellite city - Industrial, modern (BSD, Gading Serpong)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.6318, -6.2382]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bekasi",
+        "code": "bekasi",
+        "description": "Satellite city - Working class, commuters"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.9896, -6.2349]
+      }
+    }
+  ]
+}
